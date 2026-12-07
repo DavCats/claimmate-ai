@@ -3,6 +3,12 @@
 
 **AI-powered Insurance Claim Document Pre-check Assistant**
 
+## 在线体验
+
+**Live Demo:** https://claimmate-ai-dve6czvwp8nrtttn3krvwk.streamlit.app/
+
+**GitHub Repository:** https://github.com/DavCats/claimmate-ai
+
 ClaimMate AI 是一个面向保险理赔材料准备场景的规则驱动型预审原型。它通过文件文字提取和关键词规则匹配，辅助用户了解理赔申请材料的准备情况。
 
 ## 1. 项目背景
